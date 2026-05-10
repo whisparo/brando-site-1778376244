@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html class="dark bg-gradient-to-br from-gray-900 to-slate-900 text-white lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر ملابس اسطوري</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md py-4">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-600">متجر ملابس اسطوري</h1>
+            <nav class="flex items-center space-x-4 space-x-reverse">
+                <a href="#" class="text-gray-600 hover:text-indigo-600">الرئيسية</a>
+                <a href="#" class="text-gray-600 hover:text-indigo-600">المنتجات</a>
+                <a href="#" class="text-gray-600 hover:text-indigo-600">عربة التسوق</a>
+                <div class="relative">
+                    <input type="text" placeholder="بحث..." class="py-1 px-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    <button class="absolute left-2 top-1/2 -translate-y-1/2 text-gray-500 hover:text-indigo-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content - Product Grid -->
+    <main class="container mx-auto px-4 py-8">
+        <h2 class="text-3xl font-bold text-center mb-8 text-indigo-700">منتجاتنا</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Product Card 1 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition duration-300">
+                <img src="https://via.placeholder.com/400x300/A78BFA/FFFFFF?text=تي+شيرت" alt="تي شيرت أنيق" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2 text-indigo-800">تي شيرت أنيق</h3>
+                    <p class="text-gray-600 mb-4">تي شيرت قطني مريح بتصميم عصري يناسب جميع الأذواق.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-indigo-600">99 ر.س</span>
+                        <button class="bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700 transition duration-300">أضف للعربة</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition duration-300">
+                <img src="https://via.placeholder.com/400x300/60A5FA/FFFFFF?text=جينز" alt="سروال جينز عصري" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2 text-indigo-800">سروال جينز عصري</h3>
+                    <p class="text-gray-600 mb-4">جينز بقصة مستقيمة، مثالي لإطلالة يومية أنيقة ومريحة.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-indigo-600">149 ر.س</span>
+                        <button class="bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700 transition duration-300">أضف للعربة</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transform hover:scale-105 transition duration-300">
+                <img src="https://via.placeholder.com/400x300/F87171/FFFFFF?text=فستان" alt="فستان سهرة فاخر" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold mb-2 text-indigo-800">فستان سهرة فاخر</h3>
+                    <p class="text-gray-600 mb-4">فستان أنيق بتصميم فريد، يجعلك تتألقين في أي مناسبة خاصة.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-indigo-600">399 ر.س</span>
+                        <button class="bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700 transition duration-300">أضف للعربة</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6 mt-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-2">جميع الحقوق محفوظة © 2023 متجر ملابس اسطوري</p>
+            <p class="text-gray-400">✨ Powered by Brando AI</p>
+        </div>
+    </footer>
+
+</body>
+</html>
